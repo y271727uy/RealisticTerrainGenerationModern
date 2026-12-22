@@ -1,0 +1,10 @@
+{
+  "rtg/api/world/gen/feature/tree/rtg/TreeRTGAcaciaAbyssinica.java": "d22f40d4957d4913b018461d5f7515faa10babd6384513e40cce20953628372c",
+  "rtg/api/world/gen/feature/tree/rtg/TreeRTGAcaciaAbyssinicaMega.java": "33b86c34e89846fae8dfd0527d50afee35a8b7a99e1322d18f8593f027a79548",
+  "rtg/api/world/gen/feature/tree/rtg/TreeRTGAcaciaBucheri.java": "f2c3cf4152d6594e106e9a058ac32222c898ff0d8a0f1fa48ae2a60d8399afe9",
+  "rtg/api/world/gen/feature/tree/rtg/TreeRTG.java": "9ab3b686e1094b26eabc9e0fcd6c6f9b86c7a27d5ba60045bd35066bcd3623c7",
+  "rtg/api/world/gen/feature/tree/rtg/SkylightTracker.java": "f1987b02dfe3c55feee41d1c1cd0468bc80dd3c4beb23a411042b2595b00e652",
+  "rtg/api/world/gen/feature/tree/rtg/TreeDensityLimiter.java": "d3ee955d0e17047840df923c73afb57a8ac50d60278b760b53ea971804cff8c7",
+  "rtg/api/world/deco/DecoVariableTree.java": "2b676b4ef00e9b616b6f2126d2e67151a70c9383b0c3129984383da0dcf14027",
+  "rtg/api/world/deco/DecoVariableAcacia.java": "f4c314c521388f4614b91771593463308e19cef36625e1c697e51ecec0be4e22"
+}

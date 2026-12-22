@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:cherry_grove",
+    {
+      "id": "wilds:forbidden",
+      "required": false
+    }
+  ]
+}

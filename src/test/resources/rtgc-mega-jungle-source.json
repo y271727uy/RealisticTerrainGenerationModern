@@ -1,0 +1,10 @@
+{
+  "minecraft": "1.12.2",
+  "client_sha1": "0f275bc1547d01fa5f56ba34bdc87d981ee12daf",
+  "class_sha256": {
+    "bag.class": "5ca1d588b354a4be6d6f81a95a19f700f4c61f8bd7754ccfb5941273fc0f4e4e",
+    "bai.class": "98ed5180ecfde99ccc118d5424a26aec60b97aac76591a7b991730026cb54744",
+    "azg.class": "6d3e472cf4074623c6261b5cad33a868f3982c7d6364dccbf304dc3f646c2192",
+    "rk.class": "7261b531d897e8b87c58335a383ee1e209464f1757db5b11f5d1fef6113f2eb6"
+  }
+}

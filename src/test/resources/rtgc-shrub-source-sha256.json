@@ -1,0 +1,8 @@
+{
+  "rtg/api/world/gen/feature/WorldGenShrubRTG.java": "2a5a1c3ff80c72acd849ef93509538070c14ef777955edf4f6579f5f50140c7b",
+  "rtg/api/world/deco/DecoShrub.java": "ecd58af370707871452493a41efe98f322f06c585e85a66eb790981f5d9db319",
+  "rtg/RTGConfig.java": "bd13716cb4fc9a57e97968e8a8bc8ef42babf132237da01a62fa4f262d8a59b7",
+  "rtg/api/world/deco/DecoBase.java": "ceabd5184192a4a01f7b4fe46137830e0b239da7a6f8843bc8d07169d5d10414",
+  "rtg/world/biome/realistic/vanilla/RealisticBiomeVanillaPlains.java": "b4af61a658aa144b2b7f0816cb64382d011635ad69acc7d3f125dc44252ad485",
+  "rtg/api/util/ChunkInfo.java": "2ee4abc6cfed6368ce773df22482f5839b0d76646e099dc622dd7099c6ecb212"
+}

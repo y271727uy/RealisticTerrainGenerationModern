@@ -1,0 +1,8 @@
+{
+  "rtg/api/world/gen/feature/WorldGenBlob.java": "d40f153bd7d3789c4f7db3bdb773278a7a61811ab9973585340810d7bebe7e5b",
+  "rtg/api/world/gen/feature/WorldGenShrubRTG.java": "2a5a1c3ff80c72acd849ef93509538070c14ef777955edf4f6579f5f50140c7b",
+  "rtg/api/world/deco/DecoBoulder.java": "f9fb4aa9547aab596fc86dd796e9022f3c0115824c8b22bd5690debbd82780e4",
+  "rtg/api/world/deco/DecoShrub.java": "ecd58af370707871452493a41efe98f322f06c585e85a66eb790981f5d9db319",
+  "rtg/api/util/BlockUtil.java": "a55c0f3f88127555f9e02f75ef325962f10818fd9813db7211df4715a0880dc3",
+  "rtg/api/world/deco/collection/DecoCollectionTaiga.java": "797001b70233e96055cb20c7b44f7e902dc323106f81310c3650ed68fc4b60ca"
+}

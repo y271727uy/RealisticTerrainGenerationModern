@@ -1,0 +1,12 @@
+{
+  "rtg/api/world/terrain/TerrainBase.java": "c388a7ae943d2daa60a1c61f11d66c88f878ced316a827d211ad6ad359d74b15",
+  "rtg/world/biome/RtgBiomeLayout.java": "2a722da618fb9ad7981b1eb860e9e234392f4e7509fefc09d22928f6332839a8",
+  "rtg/api/util/noise/PerlinNoise.java": "5fc1a1cd99a117e2558cfcd78ef4dd990dfeca7de9477fdd79738127c9a304db",
+  "rtg/api/util/noise/SimplexNoise.java": "7f39adcfe2fcaa27d42e8c8160a7a6eeedd8f4c2cfd170bd7537871418449e68",
+  "rtg/api/util/noise/ISimplexData2D.java": "3bbf0cd4a48c9bd3a5e380be4f29622638e93880698aac35a2b2b22e9d1add44",
+  "rtg/api/util/noise/RwgNoiseGenerator.java": "e1f3dbe14ac04735ee0e3e7faad374112b5b257f646fbd1c0bee5abc5d101aeb",
+  "rtg/api/util/noise/SpacedCellularNoise.java": "befcbb8f1411aa00f074c2d831f09117458303ba61c4aeacf6ee0114851d5772",
+  "rtg/api/util/noise/CellularNoise.java": "d43699077c9726f917c5054171f6d7c4682fcea6dddaaf5a1ba0983f40478637",
+  "rtg/api/util/noise/VoronoiResult.java": "e5466d053406d577570d65ffa7ee4cb02549b55d1e9dcaf70f65e9bdd524c510",
+  "rtg/api/util/noise/RwgCellNoise.java": "63915f4635e29ce85c995fe419fb799bffb5cac9e73c9f2f89d288bd1961ae11"
+}

@@ -1,0 +1,9 @@
+{
+  "rtg/api/world/deco/DecoVariableTree.java": "2b676b4ef00e9b616b6f2126d2e67151a70c9383b0c3129984383da0dcf14027",
+  "rtg/api/world/deco/DecoVariableTaigaTree.java": "b2ba1090c14a6826b7dcd9a804c839e857f65fbe08962947df30bf47043e9128",
+  "rtg/api/world/deco/DecoVariableSpruce.java": "851d4364629b532d756dba23b07310c815e3d3644afac565e4a1851e81a063ca",
+  "rtg/api/world/gen/feature/tree/rtg/TreeMaterials.java": "1d824e9f87102d483f65c54fc2e36bddfe25b1f74196b6b89c6aba6915b3ff37",
+  "rtg/api/util/ChunkInfo.java": "2ee4abc6cfed6368ce773df22482f5839b0d76646e099dc622dd7099c6ecb212",
+  "rtg/world/biome/realistic/vanilla/RealisticBiomeVanillaColdTaiga.java": "fecb59e637920161ec83d7343faf56b331eb6d216cd2547629058eddde7cf45e",
+  "rtg/api/world/deco/collection/trees/DecoCollectionTaigaTrees.java": "e1b08698e065eadf781aff0fc8e81fb055748d23a6212e0a2c497b24bcd41ac2"
+}

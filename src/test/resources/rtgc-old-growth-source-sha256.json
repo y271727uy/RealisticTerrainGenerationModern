@@ -1,0 +1,7 @@
+{
+  "rtg/api/world/deco/collection/DecoCollectionMegaTaiga.java": "05a777dfe6dc678dc73c49b4a6bc87d376f2b62592b47294d4cd91f46e69dd90",
+  "rtg/api/world/deco/helper/DecoHelperRandomSplit.java": "483061992c1735ba578ad2a31c3439bf13506180b43ac2de5abd2b314100fa32",
+  "rtg/api/world/deco/DecoTree.java": "d91a1f5f055a624d2cfc4c28929d78a1784f0b1fe9ab3b0fe061b73cc1e45e52",
+  "rtg/world/biome/realistic/vanilla/RealisticBiomeVanillaMegaTaiga.java": "e67ef52520d63dbc06488b7cf655186eb599f104c61c3e033adf996fd0e46eda",
+  "rtg/world/biome/realistic/vanilla/RealisticBiomeVanillaMegaSpruceTaiga.java": "1c96cdb3debdf35bd6a3ef6c73e746b4c4fb951609057223e680005f54d12066"
+}

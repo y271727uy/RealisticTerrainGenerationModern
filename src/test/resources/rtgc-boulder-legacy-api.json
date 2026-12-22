@@ -1,0 +1,69 @@
+{
+  "version": "1.12.2",
+  "client": {
+    "sha1": "0f275bc1547d01fa5f56ba34bdc87d981ee12daf",
+    "size": 10180113,
+    "url": "https://piston-data.mojang.com/v1/objects/0f275bc1547d01fa5f56ba34bdc87d981ee12daf/client.jar"
+  },
+  "mcp_mapping": {
+    "url": "https://raw.githubusercontent.com/MinecraftForge/MCPConfig/master/versions/release/1.12.2/joined.tsrg",
+    "sha256": "7dada8ab1ae837b507fa9edb292bcd8660748d1bd650b10d3bd2e4f5b435f856"
+  },
+  "forge_block_patch": {
+    "url": "https://raw.githubusercontent.com/MinecraftForge/MinecraftForge/1.12.x/patches/minecraft/net/minecraft/block/Block.java.patch",
+    "sha256": "cd4d3619a67a79a2577c45eece7174cf1f5b2619d6439bf593723270d44c6a13"
+  },
+  "classes": {
+    "net/minecraft/block/BlockAir": {
+      "obfuscated": "aom",
+      "sha256": "b13eec64ac20b97084148939edf998bdf7521552efab41ab62c34e9cfc4442a7"
+    },
+    "net/minecraft/block/Block": {
+      "obfuscated": "aow",
+      "sha256": "34df728ecd5aab632eb075a7b337490ddcc6ea40257ffeb4b2306b4bcb2ad1aa"
+    },
+    "net/minecraft/block/BlockBush": {
+      "obfuscated": "apc",
+      "sha256": "338fb76d8de117523b8b699a0499c603be44f8b51cad5e9491a0182ac50992aa"
+    },
+    "net/minecraft/block/BlockDeadBush": {
+      "obfuscated": "apu",
+      "sha256": "4ad18834e3179c076c0b54e4f2a63e6a0e309db93c266ccb4ca253abcdc87f82"
+    },
+    "net/minecraft/block/BlockDoublePlant": {
+      "obfuscated": "aqb",
+      "sha256": "a0eaf2bd25b717e1ca060de7ab0cdb1aaa5030511aa968f69421f25178b06f47"
+    },
+    "net/minecraft/block/BlockLiquid": {
+      "obfuscated": "aru",
+      "sha256": "c80f7d7e0d9fe1b8f1522404ca2d2061a984cf217099ce300ec677bdea75145b"
+    },
+    "net/minecraft/block/BlockSnow": {
+      "obfuscated": "atw",
+      "sha256": "28dad360b60a00d26eed9c482120b7113304852a77a49c7bdb462106cf74d89f"
+    },
+    "net/minecraft/block/BlockTallGrass": {
+      "obfuscated": "aun",
+      "sha256": "7d9994e8361d7e6d9061401f5fb83f475f1a7103583877c1424e62b2668d467a"
+    },
+    "net/minecraft/block/BlockVine": {
+      "obfuscated": "auu",
+      "sha256": "3ff9238f305af4756519479a394463089527a576996820ee1fc69531d37f38d4"
+    },
+    "net/minecraft/block/material/MaterialLogic": {
+      "obfuscated": "bcw",
+      "sha256": "229ac742cd1e3464e51e82ab86dd35bc0558983ac04df6b2639cda33028b07ff"
+    },
+    "net/minecraft/block/material/Material": {
+      "obfuscated": "bcz",
+      "sha256": "7d66b70d5e552ef05844150cdf3c2ca0735fc90cbac10b0f69dd26013158bac3"
+    }
+  },
+  "adapter_contract": [
+    "Forge Block.isReplaceable defaults to material.isReplaceable; PLANTS and WATER are false, VINE is true.",
+    "BlockAir, BlockDeadBush, BlockTallGrass and BlockVine override to true.",
+    "BlockDoublePlant only accepts grass and fern variants.",
+    "BlockSnow only accepts one layer.",
+    "The fixture uses tall_grass for DOUBLE_PLANT, default one-layer snow, and non-replaceable flowers."
+  ]
+}

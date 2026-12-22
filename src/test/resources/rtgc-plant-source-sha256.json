@@ -1,0 +1,7 @@
+{
+  "rtg/api/world/gen/feature/WorldGenCrops.java": "d816a6c41e2d4d33f1fa2339ff191745a5799aeb1dfd85dc8d4676ec2f728e0e",
+  "rtg/api/world/gen/feature/WorldGenFlowersRTG.java": "09418ef8a2781f3597fe4385e1ca8c2f28d46cd278a31afb91e311e6f122dbdd",
+  "rtg/api/world/deco/DecoCrop.java": "3703c025286aae065132809b0e570c30628b8f74d071fa0f9ea32ae4ee0be285",
+  "rtg/api/world/deco/DecoFlowersRTG.java": "00bba53838654a65d951f90941ad6d36dccb04d0b234b4e0e4576340a0c53da0",
+  "rtg/world/biome/realistic/vanilla/RealisticBiomeVanillaPlains.java": "b4af61a658aa144b2b7f0816cb64382d011635ad69acc7d3f125dc44252ad485"
+}

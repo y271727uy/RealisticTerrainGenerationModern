@@ -1,0 +1,16 @@
+{
+  "rtg/api/world/gen/feature/tree/bop/TreeBOPBaseEucalyptus.java": "8c16523d9e8c846f7af279b232f448ed8371e9e439a776f0a56029dbdceab906",
+  "rtg/api/world/gen/feature/tree/bop/TreeBOPMediumEucalyptus.java": "52740c4793504cffc94545a01e89000789a1c7af339774a65acb5ff8b35b1c6c",
+  "rtg/api/world/gen/feature/tree/bop/TreeBOPMediumFir.java": "750f7f06c30199445a9530de162093cb2fb2d96224dd42da7f6a71b710036563",
+  "rtg/api/world/gen/feature/tree/bop/TreeBOPJacaranda.java": "0f3adb1bdcdea4115b4acd523e155370d1cd2d2947cdbcfd5160473add121926",
+  "rtg/api/world/gen/feature/tree/bop/TreeBOPTropicalRainforest.java": "1fd8ed446bc3150a93ae9dae2a932f461bde32eb73a851b300d3516f2c93c9d0",
+  "rtg/api/world/gen/feature/tree/rtg/TreeRTGBetulaUtilis.java": "925a235ba813b4a1aa67f594abb83adec42d62e8338139cada523894c0d29362",
+  "rtg/api/world/gen/feature/tree/rtg/RTG3DBranch.java": "d1e1c5a0a07e594f0cddfac2e89661f7447a72af64c9eae6fffbc1553192220d",
+  "rtg/api/world/gen/feature/tree/rtg/RTGTreeBranch.java": "1f3445167b0e227dc0e6577b4f706c7d20b3a43055f82b9971c4b7007cf04192",
+  "rtg/api/world/gen/feature/tree/rtg/RTGBranch.java": "24e0dd06f8e835ca89a548c3dcef2a8ea8478ee06621ff33ded56e31dd10edb8",
+  "rtg/api/world/gen/feature/tree/rtg/BranchVector.java": "d31fc9b9919e5c103b9a49a23a41e0f7cb732f6b3159c5694004c8981624cd2d",
+  "rtg/api/world/gen/feature/tree/rtg/SkylightTracker.java": "f1987b02dfe3c55feee41d1c1cd0468bc80dd3c4beb23a411042b2595b00e652",
+  "rtg/api/util/NormalBasis.java": "773f86ef062cdda4a5659c567f3385cba559475ff1d89a2039a24d72a747c302",
+  "rtg/api/util/FractionalBlockPos.java": "12858b69cbc8c3e8e5c0b4e1e916f118e8b1d35fcb266ae2fa0e438d858ec035",
+  "rtg/api/world/gen/feature/tree/rtg/TreeRTG.java": "9ab3b686e1094b26eabc9e0fcd6c6f9b86c7a27d5ba60045bd35066bcd3623c7"
+}

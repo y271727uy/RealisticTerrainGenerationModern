@@ -1,0 +1,7 @@
+{
+  "minecraft": "1.12.2",
+  "client_sha1": "0f275bc1547d01fa5f56ba34bdc87d981ee12daf",
+  "class": "azq.class",
+  "class_sha256": "98e55e59af9a53eed4e46c28ca5a869d3ec2fe99029e33684749df1b83046ae4",
+  "adapter": "Flat/stepped soil, upper obstructions and invalid ground with fixed vertical limits."
+}

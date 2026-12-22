@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "rtgm.y271727uy.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "rtgm.refmap.json",
+  "mixins": ["RandomStateMixin", "OpenSkyAquiferMixin", "SurfaceSystemMixin", "SurfaceRulesMixin", "DecorationMixin", "TreeFeatureMixin", "ChunkDecorationStateMixin", "FlowerFeatureMixin", "ConfiguredVegetationMixin", "VegetationCountMixin", "DefaultFlowerPlacementMixin", "SnowAndFreezeFeatureMixin", "StructureGenerationMixin"],
+  "injectors": {"defaultRequire": 1}
+}

@@ -1,0 +1,17 @@
+{
+  "rtg/api/world/gen/feature/tree/rtg/TreeRTGQuercusNigra.java": "18d025057e594608c8c4ff0207108765a392ba68b667761e788f7f4ea79120eb",
+  "rtg/api/world/gen/feature/tree/rtg/TreeRTGQuercusFalcata.java": "fa533b535d284295c6c84842cd56322757672f909a26f3c70dd706f66dbb8650",
+  "rtg/api/world/gen/feature/tree/rtg/TreeRTGBetulaNigra.java": "8fd63bfe271e24c0a1fccfef1d71c306ce90974c0e9b400176d15da1e06f25aa",
+  "rtg/api/world/gen/feature/tree/rtg/TreeRTGBetulaPendula.java": "87394561304ed6f5f730815e5d8bd25fa9ac8f0567fd077f2c9c3e6dc0df2037",
+  "rtg/api/world/gen/feature/tree/rtg/RTGTreeBranch.java": "1f3445167b0e227dc0e6577b4f706c7d20b3a43055f82b9971c4b7007cf04192",
+  "rtg/api/world/gen/feature/tree/rtg/RTGBranch.java": "24e0dd06f8e835ca89a548c3dcef2a8ea8478ee06621ff33ded56e31dd10edb8",
+  "rtg/api/world/gen/feature/tree/rtg/BranchVector.java": "d31fc9b9919e5c103b9a49a23a41e0f7cb732f6b3159c5694004c8981624cd2d",
+  "rtg/api/util/FractionalBlockPos.java": "12858b69cbc8c3e8e5c0b4e1e916f118e8b1d35fcb266ae2fa0e438d858ec035",
+  "rtg/api/world/deco/DecoVariableOak.java": "76689748ac6822d73a510069c5131fb3e881fc29d3b2183d8ecabedcb50f14db",
+  "rtg/api/world/deco/DecoVariableBirch.java": "4844c6933fb07a2dd63e93fb7bf05ba38ffe9024a1ad22e23ae995feed0232c8",
+  "rtg/api/world/deco/DecoVariableSpruce.java": "851d4364629b532d756dba23b07310c815e3d3644afac565e4a1851e81a063ca",
+  "rtg/api/world/deco/DecoVariableTree.java": "2b676b4ef00e9b616b6f2126d2e67151a70c9383b0c3129984383da0dcf14027",
+  "rtg/api/world/deco/DecoVariableMaterialTree.java": "682254fabbe46e25406b870b4670acbf88c6cdd32a59aba4798ce318e3ab678e",
+  "rtg/api/world/gen/feature/tree/rtg/TreeRTG.java": "9ab3b686e1094b26eabc9e0fcd6c6f9b86c7a27d5ba60045bd35066bcd3623c7",
+  "rtg/api/world/gen/feature/tree/rtg/TreeMaterials.java": "1d824e9f87102d483f65c54fc2e36bddfe25b1f74196b6b89c6aba6915b3ff37"
+}
